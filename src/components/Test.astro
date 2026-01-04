@@ -1,0 +1,101 @@
+---
+console.log("hello world")
+
+const txt = "hello world"
+---
+<div class="block">
+    <div class="line">
+        <div class= "p" >
+            <a href="https://www.w3schools.com/">
+                Network
+            </a>
+        </div>
+    </div>
+    <div class="line">
+        <div class= "p">
+            <a href="https://www.w3schools.com/">
+                sys admin
+            </a>
+        </div>
+    </div>
+    <div class="line">
+        <div class= "p">
+            <a href="https://www.w3schools.com/">
+                red team
+            </a>
+        </div>
+    </div>
+    <div class="line">
+        <div class= "p">
+            <a href="https://www.w3schools.com/">
+                bio hacking
+            </a>
+        </div>
+    </div>
+
+</div>
+<div class="presentation">
+    <h1>
+        Qui suis-je?
+    </h1>
+    <p>
+        Juste un ptit gars de la cité qui à commencé par la musique, avant d'explorer l'informatique et qui espere finir,  en paix,  par la mathématique.
+    </p>
+    <p>
+        Un genre de survivaliste du code, qui refuse d'abandonner le savoir au machine...
+    </p>
+    <p>
+        Pour la souveraineté, materiel, intellectuel, technique...
+    </p>
+    <p>
+        Défenceur de la francophonie de maniere général, et dans le monde de l'open source en particulier.
+    </p>
+    <p >
+        Mon github: <a class="link" href="https://github.com/w3llll-sys" target="_blank"> https://github.com/w3llll-sys</a>
+    </p>
+    <p >
+        Contact: <a class="link" href="mailto:contact@example.com"> https://github.com/w3llll-sys</a>
+    </p>
+    
+</div>
+
+
+
+<style>
+    
+    .line{
+        display: flex;
+        width:100px;
+        height: 100px;
+        background-color: blueviolet;
+        position:relative;
+        border-radius: 50%;
+        justify-content: center;   /* centre horizontalement */
+        align-items: center; 
+        animation: moveX 4s ease-in-out infinite alternate;
+        
+    }
+    .line:hover {
+    /* STOPPE L'ANIMATION au survol */
+        animation-play-state: paused;
+    }
+    
+    .p{
+        text-align: center;
+    }
+
+    @keyframes moveX {
+        from 
+        {
+            transform: translateX(0);
+            background: crimson;
+
+        }
+        to 
+        {
+            transform: translateX(500%);
+            background: royalblue;
+            
+        }
+    }
+</style>

@@ -1,5 +1,6 @@
 ---
 //import data from "../data/fhs.json"
+import Test from "./test.astro";
 import TreeNodeBase from "../components/Path.astro"
 import Tree from "../components/Tree.astro"
 import Typewriter from "astro-typewriter";
@@ -12,18 +13,14 @@ import Typewriter from "astro-typewriter";
 		<section id="hero">
 			
 			<h1 >
-				<Typewriter messages={["Les cordonier etant les plus mal chaussé...", "This was easy"]} class="big" />
+				<div>
+					cédric@bouhadra.website_perso %
+					<Typewriter messages={["A coeur vaillant", "rien d'impossible"]} class="big" />
+				</div>
 			</h1>
-			<div>
-				{
-					// data.map((m) => {
-					// 	const a = m["path"];
-					// 	return(<TreeNodeBase path={a} />)
-					// })
-				}
-			</div>
+			
 			<div id="Tree">
-				<Tree>
+				<Test>
 
 			</div>
 		
@@ -79,10 +76,10 @@ import Typewriter from "astro-typewriter";
 		margin-top: 0.25em;
 	}
 
-	#Tree 
-	{
-		margin-top: 20px;
+	#tree{
+		height: 100%;
 	}
+	
 
 </style>
 
